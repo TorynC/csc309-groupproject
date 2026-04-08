@@ -1,0 +1,234 @@
+.admin-businesses-page {
+  /* max-width: 1100px; */
+  width: min(1000px, 100%);
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+.admin-businesses-header {
+  margin-bottom: 1.5rem;
+}
+
+.admin-businesses-header h1 {
+  font-size: 2rem;
+}
+
+.admin-businesses-search {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.admin-businesses-form {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 260px;
+}
+
+.admin-businesses-form input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.admin-businesses-form input:focus {
+  border-color: #1a1a2e;
+}
+
+.admin-businesses-form button {
+  padding: 0.6rem 1.2rem;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.admin-businesses-filters {
+  gap: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.admin-businesses-filters select {
+  border-radius: 5px;
+  padding: 0.5rem;
+  border: 1px solid black;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.admin-businesses-status {
+  margin: 1rem 0;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #f7f7f7;
+}
+
+.admin-businesses-error {
+  background: #ffeaea;
+  color: #7a1d1d;
+}
+
+.admin-businesses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.2rem;
+}
+
+.admin-business-card {
+  border: 2px solid #1a1a2e;
+  border-radius: 12px;
+  background: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.admin-business-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.admin-business-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #1a1a2e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.admin-business-info h3 {
+  font-size: 1rem;
+  color: #1a1a2e;
+  margin-bottom: 0.3rem;
+}
+
+.admin-business-info p {
+  font-size: 0.84rem;
+  color: #555;
+  margin-top: 0.15rem;
+}
+
+.admin-business-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.badge-active {
+  background: #ddf8e7;
+  color: #0f6a35;
+}
+
+.badge-inactive {
+  background: #f2f2f2;
+  color: #555;
+}
+
+.badge-verified {
+  background: #e7f0ff;
+  color: #1b4f9c;
+}
+
+.badge-unverified {
+  background: #fff2de;
+  color: #815311;
+}
+
+.verify-btn {
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+}
+
+.verify-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.verify-btn.verify {
+  background: #1b4f9c;
+  color: white;
+}
+
+.verify-btn.unverify {
+  background: #8a1616;
+  color: white;
+}
+
+.admin-businesses-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.admin-businesses-pagination button {
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  background: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.admin-businesses-pagination button:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.admin-businesses-pagination span {
+  font-size: 0.9rem;
+  color: black;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .admin-businesses-page {
+    padding: 1.4rem 1rem;
+  }
+
+  .admin-businesses-form {
+    width: 100%;
+  }
+
+  .admin-businesses-filters {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .admin-businesses-filters select {
+    width: 100%;
+  }
+}

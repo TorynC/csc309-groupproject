@@ -1,0 +1,200 @@
+.qualification-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.3rem;
+}
+
+.status {
+    text-align: center;
+    padding: 4rem;
+    color: gray;
+}
+
+.error {
+    color: red;
+}
+
+.qualification-section {
+    background:white;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.qualification-section h2 {
+    font-size: 1.1rem;
+}
+
+.qual-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.qual-section-header h2 {
+  margin-right: 2rem;
+}
+
+.qual-empty {
+  color: gray;
+  font-size: 0.9rem;
+  padding: 0.5rem 0;
+}
+
+
+.qualifications-card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-top h3 {
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+}
+
+.updated {
+    font-size: 0.8rem;
+    color: gray;
+}
+
+.qual-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.qual-badge-green { background: #d4edda; color: #155724; }
+.qual-badge-blue  { background: #cce5ff; color: #004085; }
+.qual-badge-gray  { background: #e9ecef; color: #555; }
+.qual-badge-red   { background: #fee2e2; color: #c0392b; }
+
+.qual-btn {
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  align-self: flex-start;
+}
+
+.qual-btn.primary { background: #0b1d37; color: white; margin-right: 1rem; }
+.qual-btn.primary:hover { background: #162d52; }
+.qual-btn.secondary { background: white; color: #0b1d37; border: 1px solid #0b1d37; }
+.qual-btn.secondary:hover { background: #f0f4ff; }
+.qual-btn.ghost { background: white; color: #888; border: 1px solid #ddd; }
+.qual-btn.ghost:hover { border-color: #aaa; }
+
+.qual-revise-form textarea,
+.qual-create-form textarea,
+.qual-create-form select {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+}
+
+.qual-revise-form,
+.qual-create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.qual-create-form label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: darkgray;
+}
+
+.qual-form-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.qual-create-error {
+  background: #fee2e2;
+  color: red;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.qual-pending-note {
+  font-size: 0.85rem;
+  color: lightgray;
+}
+
+.resume-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.resume-link {
+  color: #0b1d37;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.resume-upload {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.resume-upload input[type="file"] {
+  display: none;
+}
+
+.resume-button {
+  background: #0b1d37;
+  color: white;
+  padding: 0.35rem 0.7rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.resume-upload.disabled .resume-button {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.resume-error {
+  color: #c0392b;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.qual-doc-label {
+  font-size: 0.85rem;
+  color: darkgray;
+  margin-bottom: 0.4rem;
+  display: block;
+}

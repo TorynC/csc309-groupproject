@@ -1,0 +1,154 @@
+.inv-page {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.header h1{ 
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 0.25rem;
+}
+
+.header p{
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.inv-empty {
+    text-align: center;
+    color: #888;
+    padding: 3rem 0;
+}
+
+.inv-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-top h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem;
+    color: #111;
+}
+
+.inv-business {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.inv-badge {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+}
+
+.inv-badge.mutual {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.inv-badge.pending {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.details {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.inv-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.inv-btn {
+    padding: 0.5rem 1.1rem;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+}
+
+.inv-btn.secondary {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.inv-btn.express {
+    background: #7c3aed;
+    color: white;
+}
+
+.inv-btn.express:hover {
+    background: #6d28d9;
+}
+
+.inv-btn.withdraw {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.inv-btn.withdraw:hover {
+    background: #fecaca;
+}
+
+.inv-status {
+    text-align: center;
+    padding: 3rem;
+    color: #888;
+}
+
+.inv-error {
+    color: #dc2626;
+}
+
+.inv-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.inv-pagination button {
+    padding: 0.5rem 1rem;
+    border-radius: 7px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.inv-pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}

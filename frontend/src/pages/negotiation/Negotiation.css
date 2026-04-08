@@ -1,0 +1,307 @@
+.neg-page {
+	max-width: 900px;
+	margin: 2rem auto;
+	padding: 0 1rem;
+}
+
+.neg-card {
+	background: #ffffff;
+	border-radius: 14px;
+	box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+	border: 1px solid #e5e7eb;
+	padding: 1.5rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.neg-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 1rem;
+}
+
+.neg-top h1 {
+	margin: 0;
+	font-size: 1.6rem;
+}
+
+.neg-subtitle {
+	margin: 0.3rem 0 0;
+	color: #475569;
+}
+
+.neg-timer {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 130px;
+	border-radius: 10px;
+	background: #eef2ff;
+	color: #3730a3;
+	padding: 0.6rem 0.9rem;
+}
+
+.neg-timer.urgent {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.neg-timer-label {
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.neg-timer-value {
+	font-size: 1.25rem;
+	font-weight: 700;
+}
+
+.neg-expired-badge,
+.neg-accepted-badge,
+.neg-declined-badge {
+	border-radius: 999px;
+	padding: 0.35rem 0.8rem;
+	font-weight: 700;
+	font-size: 0.85rem;
+}
+
+.neg-expired-badge {
+	background: #e2e8f0;
+	color: #334155;
+}
+
+.neg-accepted-badge {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.neg-declined-badge {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.neg-details {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.75rem;
+}
+
+.neg-detail-item {
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	padding: 0.65rem 0.85rem;
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.neg-label {
+	color: #64748b;
+	font-weight: 600;
+}
+
+.neg-decision-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.75rem;
+}
+
+.neg-decision-card {
+	border-radius: 10px;
+	border: 1px solid #e5e7eb;
+	background: #ffffff;
+	padding: 0.8rem;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.neg-decision-card.accept {
+	background: #f0fdf4;
+	border-color: #bbf7d0;
+	color: #166534;
+}
+
+.neg-decision-card.decline {
+	background: #fff1f2;
+	border-color: #fecdd3;
+	color: #9f1239;
+}
+
+.neg-actions {
+	display: flex;
+	gap: 0.75rem;
+}
+
+.neg-btn {
+	border: none;
+	border-radius: 10px;
+	padding: 0.65rem 1.05rem;
+	cursor: pointer;
+	font-weight: 700;
+}
+
+.neg-btn.accept {
+	background: #16a34a;
+	color: #ffffff;
+}
+
+.neg-btn.decline {
+	background: #dc2626;
+	color: #ffffff;
+}
+
+.neg-btn:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+.neg-messages-card {
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	padding: 1rem;
+	background: #fafafa;
+}
+
+.neg-messages-card h2 {
+	margin: 0;
+	font-size: 1.1rem;
+}
+
+.neg-messages-list {
+	max-height: 320px;
+	overflow-y: auto;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	padding: 0.75rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+}
+
+.neg-no-messages {
+	margin: 0;
+	color: #64748b;
+	text-align: center;
+}
+
+.neg-message {
+	border-radius: 10px;
+	padding: 0.55rem 0.65rem;
+	max-width: 85%;
+}
+
+.neg-message.system {
+	align-self: center;
+	background: #f1f5f9;
+	color: #334155;
+	text-align: center;
+}
+
+.neg-message.mine {
+	align-self: flex-end;
+	background: #dbeafe;
+}
+
+.neg-message.theirs {
+	align-self: flex-start;
+	background: #f3f4f6;
+}
+
+.neg-message p {
+	margin: 0.2rem 0;
+	white-space: pre-wrap;
+}
+
+.neg-message-author {
+	font-size: 0.75rem;
+	font-weight: 700;
+	color: #475569;
+}
+
+.neg-message-time {
+	display: block;
+	font-size: 0.7rem;
+	color: #64748b;
+}
+
+.neg-message-compose {
+	margin-top: 0.8rem;
+	display: flex;
+	gap: 0.65rem;
+}
+
+.neg-message-compose textarea {
+	flex: 1;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 0.6rem;
+	resize: vertical;
+	min-height: 72px;
+	font: inherit;
+}
+
+.neg-message-compose button {
+	border: none;
+	background: #1d4ed8;
+	color: #ffffff;
+	border-radius: 10px;
+	padding: 0.65rem 1rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.neg-message-compose button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.neg-status {
+	text-align: center;
+	padding: 3rem 1rem;
+}
+
+.neg-back {
+	color: #1d4ed8;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.neg-error,
+.neg-error-inline {
+	color: #b91c1c;
+}
+
+.neg-finished-note {
+	background: #ecfeff;
+	border: 1px solid #bae6fd;
+	color: #0e7490;
+	border-radius: 10px;
+	padding: 0.7rem 0.9rem;
+	font-size: 0.92rem;
+}
+
+@media (max-width: 700px) {
+	.neg-top {
+		flex-direction: column;
+	}
+
+	.neg-details,
+	.neg-decision-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.neg-actions {
+		flex-direction: column;
+	}
+
+	.neg-message-compose {
+		flex-direction: column;
+	}
+}

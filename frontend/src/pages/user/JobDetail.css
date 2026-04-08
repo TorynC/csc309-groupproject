@@ -1,0 +1,166 @@
+.jd-page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.back {
+    color: gray;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.back:hover {
+    color: rgb(69, 69, 69);
+}
+
+.jd-status {
+    text-align: center;
+    padding: 4rem;
+    color: gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.jd-error {
+  color: red;
+  background: #fee2e2;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+}
+
+.jd-card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.5);
+    display: flex;
+    padding: 5rem;
+    gap: 1.5rem;
+    flex-direction: column;
+}
+
+.jd-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.jd-header h1{
+    font-size: 1.6rem;
+    margin-bottom: 0.3rem;
+}
+
+.jd-business {
+    font-size: 0.95rem;
+}
+
+.jd-status-badge {
+    padding: 0.3rem 0.9rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform:capitalize;
+    white-space: nowrap;
+}
+
+.status-open    { background: #d4edda; color: #155724; }
+.status-filled  { background: #cce5ff; color: #004085; }
+.status-cancelled { background: #f8d7da; color: #721c24; }
+.status-completed { background: #e2e3e5; color: #383d41; }
+
+.jd-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.jd-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.jd-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing:0.5px;
+}
+
+.jd-note span:last-child {
+    color: #555;
+    line-height: 1.6;
+}
+
+.jd-action {
+    border-top: 1px solid #f0f0f0;
+    padding-top: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.jd-action-error{
+    background: #fee2e2;
+    color: #c0392b;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.jd-interest-btn {
+    padding: 0.75rem 1.5rem;
+    border: none; 
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer; 
+    align-self: flex-start;
+    font-weight: 600;
+}
+
+.jd-interest-btn.express {
+    background: #0b1d37;
+    color: white;
+}
+
+.jd-interest-btn.express:hover:not(:disabled) {
+    background: #162d52;
+}
+
+.jd-interest-btn.withdraw {
+    background: white;
+    color: #c0392b;
+    border: 1px solid #c0392b;
+}
+
+.jd-interest-btn.withdraw:hover:not(:disabled) {
+    background: #fee2e2;
+}
+
+.jd-interest.btn:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.jd-interested-note {
+    font-size: 0.85rem;
+    color: #155724;
+}
+
+.jd-closed {
+    background: #f8f9fa;
+    color: #888;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-align:center;
+}
+
+

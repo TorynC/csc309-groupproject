@@ -1,0 +1,144 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Account {
+  id Int @id @default(autoincrement())
+  utorid String? @unique
+  email String @unique
+  password String
+  role String 
+  activated Boolean @default(false)
+  resetToken String? 
+  expiresAt DateTime?
+  createdAt DateTime @default(now())
+  user User?
+  business Business?
+  admin Admin?
+}
+
+model User {
+  id Int @id
+  account Account @relation(fields: [id], references: [id])
+  firstName String
+  lastName String
+  phoneNumber String @default("")
+  postalAddress String @default("")
+  birthday String @default("1970-01-01")
+  avatar String? 
+  resume String?
+  biography String? 
+  suspended Boolean @default(false)
+  available Boolean @default(false)
+  lastActive DateTime? 
+
+  qualifications Qualification[]
+  interests Interest[]
+  negotiations Negotiation[]
+  filledJobs Job[] @relation("FilledJobs")
+}
+
+model Business {
+  id Int @id
+  account Account @relation(fields: [id], references: [id])
+  businessName String 
+  ownerName String
+  phoneNumber String 
+  postalAddress String
+  lon Float
+  lat Float
+  verified Boolean @default(false)
+  biography String?
+  avatar String? 
+
+  jobs Job[]
+  
+}
+
+model PositionType {
+  id Int @id @default(autoincrement())
+  name String
+  description String
+  hidden Boolean @default(true)
+  qualifications Qualification[]
+  jobs Job[]
+}
+
+model Qualification {
+  id Int @id @default(autoincrement())
+  status String @default("created")
+  note String @default("")
+  document String? 
+  updatedAt DateTime @updatedAt
+
+  userId Int
+  user User @relation(fields: [userId], references: [id])
+  positionTypeId Int
+  positionType PositionType @relation(fields: [positionTypeId], references: [id])
+
+  @@unique([userId, positionTypeId])
+}
+
+model Job {
+  id Int @id @default(autoincrement())
+  status String @default("open")
+  salaryMin Float
+  salaryMax Float
+  startTime DateTime 
+  note String @default("")
+  endTime DateTime
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+
+  businessId Int
+  business Business @relation(fields: [businessId], references: [id])
+  positionTypeId Int
+  positionType PositionType @relation(fields: [positionTypeId], references: [id])
+
+  workerId Int?
+  worker User? @relation("FilledJobs", fields: [workerId], references: [id])
+
+  interests Interest[]
+  negotiations Negotiation[]
+}
+
+model Interest { 
+  id Int @id @default(autoincrement())
+  candidateInterest Boolean? 
+  businessInterest Boolean?
+  userId Int
+  user User @relation(fields: [userId], references: [id])
+  jobId Int
+  job Job @relation(fields: [jobId], references: [id])
+
+  negotiation Negotiation?
+
+  @@unique([userId, jobId])
+}
+
+model Negotiation {
+  id Int @id @default(autoincrement())
+  status String @default("active")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  expiresAt DateTime
+
+  candidateDecision String?
+  businessDecision String?
+  interestId Int @unique
+  interest Interest @relation(fields: [interestId], references: [id])
+  jobId Int
+  job Job @relation(fields: [jobId], references: [id])
+  userId Int
+  user User @relation(fields: [userId], references: [id])
+}
+
+model Admin {
+  id Int @id
+  account Account @relation(fields: [id], references: [id])
+}

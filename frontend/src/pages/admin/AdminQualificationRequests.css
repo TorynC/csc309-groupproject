@@ -1,0 +1,211 @@
+.admin-qual-page {
+  /* max-width: 1100px; */
+  width: min(1000px, 100%);
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+.admin-qual-header {
+  margin-bottom: 1.5rem;
+}
+
+.admin-qual-header h1 {
+  font-size: 2rem;
+}
+
+.admin-qual-header p {
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+.admin-qual-search {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.admin-qual-form {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 260px;
+}
+
+.admin-qual-form input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.admin-qual-form input:focus {
+  border-color: #1a1a2e;
+}
+
+.admin-qual-form button {
+  padding: 0.6rem 1.2rem;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.admin-qual-status {
+  margin: 1rem 0;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #f7f7f7;
+}
+
+.admin-qual-error {
+  background: #ffeaea;
+  color: #7a1d1d;
+}
+
+.admin-qual-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.2rem;
+}
+
+.admin-qual-card {
+  border: 2px solid #1a1a2e;
+  border-radius: 12px;
+  background: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.admin-qual-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.admin-qual-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #1a1a2e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.admin-qual-info h3 {
+  font-size: 1rem;
+  color: #1a1a2e;
+  margin-bottom: 0.3rem;
+}
+
+.admin-qual-info p {
+  font-size: 0.84rem;
+  color: #555;
+  margin-top: 0.15rem;
+}
+
+.admin-qual-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.badge-submitted {
+  background: #e7f0ff;
+  color: #1b4f9c;
+}
+
+.badge-revised {
+  background: #fff2de;
+  color: #815311;
+}
+
+.admin-qual-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.qual-btn {
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+}
+
+.qual-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.qual-btn.approve {
+  background: #1b4f9c;
+  color: white;
+}
+
+.qual-btn.reject {
+  background: #8a1616;
+  color: white;
+}
+
+.admin-qual-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.admin-qual-pagination button {
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  background: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.admin-qual-pagination button:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.admin-qual-pagination span {
+  font-size: 0.9rem;
+  color: black;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .admin-qual-page {
+    padding: 1.4rem 1rem;
+  }
+
+  .admin-qual-form {
+    width: 100%;
+  }
+}

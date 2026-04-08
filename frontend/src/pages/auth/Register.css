@@ -1,0 +1,150 @@
+.register-page {
+  min-height: calc(100vh - 60px);
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(180deg, #e6edf6 0%, #f7f9fc 45%, #f0f3f9 100%);
+}
+
+.register-panel {
+  width: 100%;
+  max-width: 720px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #dbe2ed;
+  box-shadow: 0 12px 30px rgba(12, 27, 52, 0.1);
+  padding: 2rem;
+}
+
+.register-panel h1 {
+  font-size: 2rem;
+  color: #10213e;
+}
+
+.subtitle {
+  margin-top: 0.3rem;
+  color: #4b5d7d;
+}
+
+.type-switch {
+  margin-top: 1.2rem;
+  display: flex;
+  gap: 0.5rem;
+  background: #eff3f9;
+  border-radius: 999px;
+  padding: 0.3rem;
+  width: fit-content;
+}
+
+.type-switch button {
+  border: 0;
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-weight: 700;
+  color: #27406c;
+  cursor: pointer;
+}
+
+.type-switch button.active {
+  background: #143360;
+  color: #fff;
+}
+
+.register-form {
+  margin-top: 1.2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.register-form label {
+  display: grid;
+  gap: 0.35rem;
+  color: #24314a;
+  font-weight: 600;
+}
+
+.register-form input {
+  border: 1px solid #c7d3e4;
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font-size: 1rem;
+}
+
+.register-form input:focus {
+  outline: 2px solid #7ea4de;
+  border-color: #4a78c2;
+}
+
+.coord-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.hint {
+  margin-top: -0.2rem;
+  color: #5a6f92;
+  font-size: 0.9rem;
+}
+
+.error-text {
+  color: #b42318;
+  background: #fdecec;
+  border: 1px solid #f8c6c5;
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+}
+
+.submit-btn {
+  margin-top: 0.2rem;
+  border: 0;
+  border-radius: 10px;
+  background: #143360;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.success-panel {
+  text-align: center;
+}
+
+.activation-link {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #143360;
+  color: #fff;
+  padding: 0.75rem 1.1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.meta {
+  margin-top: 0.8rem;
+  color: #486185;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 1.2rem;
+  color: #143360;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .register-panel {
+    padding: 1.25rem;
+  }
+
+  .coord-grid {
+    grid-template-columns: 1fr;
+  }
+}

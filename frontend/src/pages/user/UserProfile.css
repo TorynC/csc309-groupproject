@@ -1,0 +1,283 @@
+.user-profile-page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.loading {
+    text-align: center;
+    padding: 4rem;
+    color: gray;
+}
+
+.error {
+    color: red;
+}
+
+
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: white;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.30);
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #0b1d37;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    overflow: hidden;
+    flex-shrink: 0;
+    cursor: pointer;
+    position: relative;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar input {
+    display: none;
+}
+
+.avatar-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    padding: 0.5rem;
+    background: rgba(0, 0, 0, 0.62);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.avatar:hover .avatar-overlay,
+.avatar:focus-within .avatar-overlay {
+    opacity: 1;
+}
+
+.avatar-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.avatar-disabled {
+    cursor: not-allowed;
+}
+
+.avatar-disabled .avatar-overlay {
+    opacity: 1;
+}
+
+.avatar-error {
+    margin: 0;
+    color: #b91c1c;
+    font-size: 0.72rem;
+    max-width: 130px;
+    text-align: center;
+}
+
+.main h1 {
+    font-size: 1.6rem;
+    color: #1a1a2e;
+    margin-bottom: 0.2rem;
+}
+
+.email {
+    color: grey;
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.edit-button {
+    margin-left: 0.8rem;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 8px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    cursor: pointer;
+}
+
+.toggle-available-btn {
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    border: 2px solid #878787;
+    border-radius: 9px;
+}
+
+.edit-form { 
+    margin-top: 0.6rem; 
+}
+.edit-row { 
+    display: flex; 
+    gap: 0.6rem; 
+    margin-bottom: 0.5rem; 
+}
+.edit-row input, .edit-row textarea { 
+    padding: 0.5rem; 
+    border-radius: 8px; 
+    border: 1px solid #d1d5db; 
+    flex: 1; 
+}
+.edit-row textarea { 
+    min-height: 80px; 
+    resize: vertical; 
+}
+.edit-actions { 
+    display: flex; 
+    gap: 0.6rem; 
+    margin-top: 0.4rem; 
+}
+.save-button { 
+    background: #0b1d37; 
+    color: white; 
+    padding: 0.4rem 0.8rem; 
+    border-radius: 8px; 
+    border: none; 
+    cursor: pointer; 
+}
+.cancel-button { 
+    background: transparent; 
+    border: 1px solid #d1d5db; 
+    padding: 0.35rem 0.7rem; 
+    border-radius: 8px; 
+    cursor: pointer; 
+}
+.save-error { 
+    color: #b91c1c; 
+    margin: 0; 
+    font-size: 0.85rem; 
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 60;
+}
+.modal {
+    background: white;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 720px;
+    padding: 1.25rem;
+    box-shadow: 0 10px 40px rgba(2,6,23,0.3);
+    position: relative;
+}
+.modal-close {
+    position: absolute;
+    right: 0.6rem;
+    top: 0.4rem;
+    background: transparent;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+.modal-body { 
+    display: flex; gap: 1rem; flex-direction: column; 
+}
+
+.badges {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 12px;
+    font-weight: 600;
+    
+}
+
+.badge-green { background: #d4edda; color: green; }
+.badge-gray  { background: rgb(181, 181, 181); color: black; }
+.badge-red   { background: #fee2e2; color: red; }
+
+.details {
+    background: white;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.30);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.fields {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+.label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.bio span:last-child {
+    color: grey;
+    line-height: 1.67;
+}
+
+.details a {
+    color: #0b1d37;
+    font-size: 0.9rem;
+}
+
+.resume-row {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+.resume-upload input {
+    display: none;
+}
+.resume-button {
+    background: #0b1d37;
+    color: white;
+    padding: 0.35rem 0.6rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+.resume-upload.disabled .resume-button {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+.resume-error {
+    margin: 0.25rem 0 0 0;
+    color: #b91c1c;
+    font-size: 0.78rem;
+}

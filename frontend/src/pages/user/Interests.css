@@ -1,0 +1,195 @@
+.interest-page {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.int-header h1{
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 0.25rem;
+}
+
+.int-header p{
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.int-negotiation-warning {
+    background: #fff7ed;
+    color: #9a3412;
+    border: 1px solid #fed7aa;
+    border-radius: 8px;
+    padding: 0.7rem 0.85rem;
+    margin-bottom: 1rem;
+    font-size: 0.92rem;
+}
+
+.int-negotiation-warning a {
+    color: #b45309;
+    font-weight: 700;
+}
+
+.int-empty {
+    text-align:center;
+    color: #888;
+    padding: 3rem 0;
+}
+
+.int-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.int-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.30);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+
+.int-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.int-card-top h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem;
+    color: #111;
+}
+
+.int-business {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.int-badges {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.int-badge {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+}
+
+.int-badge.mutual {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.int-badge.status-open { background: #dbeafe; color: #1e40af; }
+.int-badge.status-filled { background: #fef9c3; color: #854d0e; }
+.int-badge.status-expired { background: #f3f4f6; color: #6b7280; }
+.int-badge.status-canceled { background: #fee2e2; color: #991b1b; }
+.int-badge.status-completed { background: #d1fae5; color: #065f46; }
+
+.int-details {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.int-mutual-note {
+    font-size: 0.875rem;
+    color: #065f46;
+    background: #f0fdf4;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    margin: 0;
+}
+
+.int-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.int-btn {
+    padding: 0.5rem 1.1rem;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+}
+
+.int-btn.secondary {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.int-btn.negotiate {
+    background: #2837d9;
+    color: white;
+}
+
+.int-btn.negotiate:hover:not(:disabled) {
+    background: #2837d9;
+}
+
+.int-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.int-status {
+    text-align: center;
+    padding: 3rem;
+    color: #888;
+}
+
+.int-error { color: #dc2626; }
+
+.int-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.int-pagination button {
+    padding: 0.5rem 1rem;
+    border-radius: 7px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.int-pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.int-in-negotiation {
+    font-size: 0.875rem;
+    color: #7c3aed;
+    font-weight: 600;
+    padding: 0.5rem 0;
+}
+
+.int-discovery-warning {
+    font-size: 0.875rem;
+    color: #b45309;
+    font-weight: 600;
+    padding: 0.5rem 0;
+}

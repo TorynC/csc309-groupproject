@@ -1,0 +1,397 @@
+.business-jobs-page {
+  color: #1a1a2e;
+  max-width: 1150px;
+  margin: 2rem auto;
+  padding: 0 1rem 3rem;
+}
+
+.business-jobs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.business-jobs-header h1 {
+  margin: 0;
+  color: #0b1d37;
+}
+
+.business-jobs-subtitle {
+  margin-top: 0.35rem;
+  color: #5f6470;
+}
+
+.business-primary-btn,
+.business-secondary-btn,
+.business-danger-btn,
+.business-link-btn,
+.business-reset-filters-btn {
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.business-primary-btn {
+  background: #0b1d37;
+  color: white;
+  border: 1px solid #0b1d37;
+}
+
+.business-primary-btn:hover:not(:disabled) {
+  opacity: 0.92;
+}
+
+.business-secondary-btn {
+  background: white;
+  color: #0b1d37;
+  border: 1px solid #c9d0da;
+}
+
+.business-secondary-btn:hover:not(:disabled) {
+  background: #f4f7fb;
+}
+
+.business-danger-btn {
+  background: white;
+  color: #b42318;
+  border: 1px solid #efc1bc;
+}
+
+.business-danger-btn:hover:not(:disabled) {
+  background: #fff3f1;
+}
+
+.business-link-btn {
+  background: #eef4ff;
+  color: #1b4f9c;
+  border: 1px solid #c9ddff;
+}
+
+.business-link-btn:hover {
+  background: #e4efff;
+}
+
+.business-primary-btn:disabled,
+.business-secondary-btn:disabled,
+.business-danger-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.business-jobs-success,
+.business-jobs-error,
+.business-inline-note {
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.business-jobs-success {
+  background: #e9f9ee;
+  color: #166534;
+  border: 1px solid #b7e4c0;
+}
+
+.business-jobs-error {
+  background: #fee2e2;
+  color: #b42318;
+  border: 1px solid #f5b5b5;
+}
+
+.business-inline-note {
+  background: #f8fafc;
+  color: #4a5565;
+  border: 1px solid #e2e8f0;
+  font-size: 0.92rem;
+}
+
+.business-job-form-card {
+  background: white;
+  border: 1px solid #e7ebf0;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+  margin-bottom: 1.2rem;
+}
+
+.business-job-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.business-job-form-header h2 {
+  margin: 0;
+  color: #0b1d37;
+}
+
+.business-job-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.business-job-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: #28303f;
+}
+
+.business-job-form input,
+.business-job-form select,
+.business-job-form textarea,
+.business-job-controls input,
+.business-job-controls select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.8rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid #d6dce5;
+  font-size: 0.95rem;
+  background: white;
+}
+
+.business-job-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.business-job-form-full {
+  grid-column: 1 / -1;
+}
+
+.business-job-form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.business-job-controls {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+  align-items: end;
+}
+
+.business-reset-filters-btn {
+  border: 1px solid #0b1d37;
+  background: #0b1d37;
+  color: #fff;
+}
+
+.business-time-filters {
+  grid-column: 1 / -1;
+}
+
+.business-time-filters-row {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.business-time-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.business-time-filter-label {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #555;
+}
+
+.business-time-filter-group input {
+  min-width: 220px;
+}
+
+.business-status-filters {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.15rem 0 0.2rem;
+}
+
+.status-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.92rem;
+  color: #3f4754;
+}
+
+.business-jobs-status {
+  text-align: center;
+  padding: 3rem;
+  color: #888;
+}
+
+.business-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.business-job-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.4rem 1.6rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  color: inherit;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.business-job-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.business-job-card-top h3 {
+  font-size: 1.05rem;
+  color: #1a1a2e;
+  margin: 0 0 0.2rem;
+}
+
+.business-job-id {
+  font-size: 0.85rem;
+  color: #888;
+  margin: 0;
+}
+
+.business-job-salary {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0b1d37;
+  white-space: nowrap;
+}
+
+.business-job-card-bottom {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+  color: #666;
+  align-items: center;
+}
+
+.business-job-actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-top: 0.2rem;
+}
+
+.business-job-status-badge,
+.business-worker-badge {
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.business-job-status-badge {
+  margin-left: auto;
+}
+
+.business-worker-badge {
+  background: #e7f0ff;
+  color: #1b4f9c;
+}
+
+.status-open {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-filled {
+  background: #cce5ff;
+  color: #1b4f9c;
+}
+
+.status-expired,
+.status-canceled,
+.status-completed {
+  background: #ffe2e2;
+  color: #8a1616;
+}
+
+.business-job-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.business-job-pagination button {
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.business-job-pagination button:hover:not(:disabled) {
+  background: #0b1d37;
+  color: white;
+  border-color: #0b1d37;
+}
+
+.business-job-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.business-job-pagination span {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .business-job-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .business-job-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .business-jobs-header,
+  .business-job-form-header,
+  .business-job-card-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .business-job-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .business-job-actions {
+    flex-direction: column;
+  }
+
+  .business-job-status-badge {
+    margin-left: 0;
+  }
+}
